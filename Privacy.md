@@ -10,9 +10,9 @@ Chrome will ask you for the following permissions when you install HSO. Here’s
 ## Logging
 You can opt-out of logging, in which case no data will be sent to our servers. If you do enable logging, then the following data will be logged. Data is anonymized and will not be shared with anyone outside our research team.
 
-Enabled goals and interventions
+* Enabled goals and interventions
+* For each visit to a goal site: which intervention was deployed, and how long you spent
 
-For each visit to a goal site: which intervention was deployed, and how long you spent
 ## Stanford IRB
 This is the text from the Stanford IRB (our research ethics board) that you are shown upon installation. If you have HSO installed, you can access it by going here
 
