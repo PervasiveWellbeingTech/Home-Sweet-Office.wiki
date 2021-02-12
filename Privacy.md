@@ -2,12 +2,16 @@
 Chrome will ask you for the following permissions when you install HSO. Here’s how we use them:
 
 “Read and Write Data on All Websites”: We need this permission to change the appearance of pages and deploy interventions on the sites you choose to reduce your time spent on.
+
 “Show Notifications”: We use notifications to show you a daily summary of how much progress you have made towards achieving your goals.
+
 “Browsing History”: We use your browsing history to determine how much time you’ve spent on sites in the past, so we can measure how much time you’ve been saving.
+
 ## Logging
 You can opt-out of logging, in which case no data will be sent to our servers. If you do enable logging, then the following data will be logged. Data is anonymized and will not be shared with anyone outside our research team.
 
 Enabled goals and interventions
+
 For each visit to a goal site: which intervention was deployed, and how long you spent
 ## Stanford IRB
 This is the text from the Stanford IRB (our research ethics board) that you are shown upon installation. If you have HSO installed, you can access it by going here
