@@ -30,7 +30,7 @@ Below is the most relevant information for how to make changes to HSO.
 * When is the data logged
 ## [Testing](https://github.com/PervasiveWellbeingTech/Home-Sweet-Office/wiki/Testing)
 * How to test extension in browser before deploying
-## [Deployment](https://github.com/PervasiveWellbeingTech/Home-Sweet-Office/wiki/Deployment)
+## [Publishing](https://github.com/PervasiveWellbeingTech/Home-Sweet-Office/wiki/Publishing)
 * How to publish extension in Google Chrome Store
 
 ## [External](https://github.com/PervasiveWellbeingTech/Home-Sweet-Office/wiki/External)
