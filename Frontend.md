@@ -1,7 +1,4 @@
-## Typescript, Livescript, the Popup.html window, the onboarding window
-
 ## How to add more onboarding screens
-
 
 ## How does the popup window work
 
