@@ -8,10 +8,8 @@ The extension lets users 1) track and increase their productivity online, and 2)
 
 HSO was further developed from Habitlab. You can find the [code for Habitlab here](https://github.com/habitlab/habitlab).
 
-# What is the goal of HSO?
-
 # Developer Information
-## Frontend
+## [Frontend]()
 Typescript, Livescript, the Popup.html window, the onboarding window
 ## Backend
 Popup backend, onboarding backend, background file
