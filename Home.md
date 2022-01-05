@@ -32,7 +32,7 @@ HSO was further developed from Habitlab. You can find the [code for Habitlab her
 ### ML
 A ML server is deployed and managed in Google Cloud.
 ### Google Cloud
-The backend of HSO is managed in Google Cloud.
+The backend of HSO is managed in Google Cloud. The saved [code for the servers is here](https://github.com/PervasiveWellbeingTech/HSO-Server). The repository is not linked to the actual deployed server code.
 ### MongoDB
 HSO data (not habitlab) is logged into a MongoDB database. 
 
