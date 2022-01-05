@@ -9,14 +9,16 @@ The extension lets users 1) track and increase their productivity online, and 2)
 HSO was further developed from Habitlab. You can find the [code for Habitlab here](https://github.com/habitlab/habitlab).
 
 # Developer Information
-## [Frontend]()
+## [Frontend](https://github.com/PervasiveWellbeingTech/Home-Sweet-Office/wiki/Frontend)
 Typescript, Livescript, the Popup.html window, the onboarding window
-## Backend
+## [Backend](https://github.com/PervasiveWellbeingTech/Home-Sweet-Office/wiki/Backend)
 Popup backend, onboarding backend, background file
-## ML
+## [Data](https://github.com/PervasiveWellbeingTech/Home-Sweet-Office/wiki/Data)
+## [External](https://github.com/PervasiveWellbeingTech/Home-Sweet-Office/wiki/External)
+### ML
 A ML server is deployed and managed in Google Cloud.
-## Google Cloud
+### Google Cloud
 The backend of HSO is managed in Google Cloud.
-## MongoDB
+### MongoDB
 HSO data (not habitlab) is logged into a MongoDB database. 
 
