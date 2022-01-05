@@ -46,15 +46,45 @@ To make panel show up:
 `localstorage_setstring("panel_timer", (new Date()).getTime())`
 
 ## How does the nudge icon work
+Files: background.ls
 The icon has three stages: normal, nudge, and notif
-Localstorage has a set of timers and variables that control the icon. These are set in background.ls every time a new browser is opened.
+
+### Nudge
+
+Localstorage has a set of timers and variables that control the icon. These are set in background.ls every time a new browser is opened. 
 ```
 localStorage.setItem('icon_nudge_active', false)
 localStorage.setItem('icon_notif_active', false)
 default_nudge_time = '120'
+localStorage.setItem("nudge_time", default_nudge_time)
 disable_icon_changes = true # Remove habitlab icon changes
 disable_icon_timer = true # Remove habitlab icon timer
-
+# Active nudge can be of up to 3 levels
+localStorage.setItem("nudge_level", "0")
+# Timestamp set to when nudge was last activated
+localStorage.setItem("nudge_set_time", '0')
+# Diff between curr time and nudge_set_time
+localStorage.setItem("nudge_time_since", '0')
 ```
+
+Right afterwards, the database is queried to fill in the specific nudge time set by the user during their onboarding. The nudge time represents minutes.
+
+`localStorage.setItem("nudge_time", profile_info.nudge_time)`
+
+The nudge is activated in three stages. See: `# Activating nudge after interval`:
+>     If timer above nudge_time threshold activate nudge and change to stage 1 for 15 mins
+>     After 15 mins, turn off and wait nudge_time / 2
+>     After nudge_time / 2, change to stage 2 and wait for 15 mins
+>     After 15 mins, turn off and wait nudge time / 4
+>     After nudge_time / 4, change to stage 3 and leave until user takes intervention
+
+Once activated, `icon_nudge_active` will be set to true and the nudge will change colors. See `### HSO nudge animation` for more details
+
+### Notif
+
+The extension queries the database to see if there's a survey available for the user once a new browser window is open and after x hours. See `### Check for survey every x hours`
+
+If, after querying the database, a survey is available for the user AND the nudge is not active, `icon_notif_active` will be set to true and the icon will display a small red dot to notify the user. The icon will return to normal when surveys are completed and no other are available. 
+
 
 ## How does the survey button work
