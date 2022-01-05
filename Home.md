@@ -9,6 +9,7 @@ The extension lets users 1) track and increase their productivity online, and 2)
 HSO was further developed from Habitlab. You can find the [code for Habitlab here](https://github.com/habitlab/habitlab).
 
 # Developer Information
+Below is the most relevant information for how to make changes to HSO.
 ## [Frontend](https://github.com/PervasiveWellbeingTech/Home-Sweet-Office/wiki/Frontend)
 * Typescript, Livescript, the Popup.html window, the onboarding window
 * How to add more onboarding screens
@@ -27,6 +28,10 @@ HSO was further developed from Habitlab. You can find the [code for Habitlab her
 * What data gets logged
 * How is the data in MongoDB organized
 * When is the data logged
+## [Testing](https://github.com/PervasiveWellbeingTech/Home-Sweet-Office/wiki/Testing)
+* How to test extension in browser before deploying
+## [Deployment](https://github.com/PervasiveWellbeingTech/Home-Sweet-Office/wiki/Deployment)
+* How to publish extension in Google Chrome Store
 
 ## [External](https://github.com/PervasiveWellbeingTech/Home-Sweet-Office/wiki/External)
 ### ML
