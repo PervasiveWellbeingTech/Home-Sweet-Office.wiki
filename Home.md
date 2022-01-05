@@ -11,9 +11,23 @@ HSO was further developed from Habitlab. You can find the [code for Habitlab her
 # Developer Information
 ## [Frontend](https://github.com/PervasiveWellbeingTech/Home-Sweet-Office/wiki/Frontend)
 Typescript, Livescript, the Popup.html window, the onboarding window
+How to add more onboarding screens
+How to add more panels to the popup window
+How does the nudge icon work
+How does the survey button work
 ## [Backend](https://github.com/PervasiveWellbeingTech/Home-Sweet-Office/wiki/Backend)
 Popup backend, onboarding backend, background file
+What happens in the background
+How does HSO log data
+How does getting a stress intervention work
+How does a stress intervention get logged
+How does the survey button work in the backend
+
 ## [Data](https://github.com/PervasiveWellbeingTech/Home-Sweet-Office/wiki/Data)
+What data gets logged
+How is the data in MongoDB organized
+When is the data logged
+
 ## [External](https://github.com/PervasiveWellbeingTech/Home-Sweet-Office/wiki/External)
 ### ML
 A ML server is deployed and managed in Google Cloud.
