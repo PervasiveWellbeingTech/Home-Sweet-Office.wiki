@@ -12,8 +12,12 @@ Popup.ls checks the localstorage browser variables to see which panel to display
 The popup window opens on the "home" panel. This includes the Stress Management, Productivity, and Most visited sites cards. 
 
 ## How does a stress intervention work
+Files: popup.html, popup.ls
 
-home -> stress_before -> intervention_loading -> intervention_display -> ask_intervention_done -> intervention_end or stress_after -> intervention_end
+
+Panels:
+
+```home -> stress_before -> intervention_loading -> intervention_display -> ask_intervention_done -> (intervention_end or stress_after) -> intervention_end```
 
 
 ## How to add more panels to the popup window
@@ -41,12 +45,13 @@ To make panel show up:
 1.  Under `ready: ->>` and `# show appropriate panel`, add another condition for your panel
 2. In popup.ls, make sure this.name_of_panel is set to true and all other names are set to false whenever panel should appear (e.g. `this.stress_intervention_loading = true`)
 2. Make sure that the "current_panel" variable in localstorage is the name of the panel (e.g. "stress_intervention_loading") for data recording purposes.
-3. Reset panel timer for data recording purposes by resetting the localstorage variable (just add this line): 
+3. Reset panel timer for data recording purposes by resetting the localstorage variable: 
 
 `localstorage_setstring("panel_timer", (new Date()).getTime())`
 
 ## How does the nudge icon work
 Files: background.ls
+
 The icon has three stages: normal, nudge, and notif
 
 ### Nudge
@@ -90,3 +95,10 @@ The extension queries the database to see if there's a survey available for the 
 If, after querying the database, a survey is available for the user AND the nudge is not active, `icon_notif_active` will be set to true and the icon will display a small red dot to notify the user. The icon will return to normal when surveys are completed and no other are available. 
 
 ## How does the survey button work
+files: background.ls, popup.html, popup.ls
+
+The extension queries the database to see if there's a survey available for the user once a new browser window is open, once the popup window is opened, and after x hours. See `# Call database for survey` and `### Check for survey every x hours` in background.ls and see `check_for_survey` in popup.ls
+
+If any survey data is received, the data is stored as a json strin in localstorage using `localStorage.setItem("survey_data", "{}")`. The icon changes to show the notification and the survey button in popup.html is enabled. See `enable_survey_button` in popup.ls.
+
+If the survey has been completed, next time the extension checks for a survey it won't find any. The notif icon will turn off and the survey button will disappear. The notif icon and survey button might appear even after completing a survey since there might be some time between completion and the extension checking for a survey.
