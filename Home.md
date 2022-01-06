@@ -29,10 +29,6 @@ Below is the most relevant information for how to make changes to HSO.
 * How does a stress intervention get logged
 * How does the survey button work in the backend
 
-## [Data](https://github.com/PervasiveWellbeingTech/Home-Sweet-Office/wiki/Data)
-* What data gets logged
-* How is the data in MongoDB organized
-* When is the data logged
 ## [Testing](https://github.com/PervasiveWellbeingTech/Home-Sweet-Office/wiki/Testing)
 * How to test extension in browser before deploying
 ## [Publishing](https://github.com/PervasiveWellbeingTech/Home-Sweet-Office/wiki/Publishing)
