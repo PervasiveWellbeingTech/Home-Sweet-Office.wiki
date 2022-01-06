@@ -54,7 +54,7 @@ home -> stress_before -> intervention_loading -> intervention_display -> ask_int
 - stress_after: 5-point scale that asks user "How did you feel after completing intervention?" from Much Better to Much Worse
 - intervention_end: Last panel with optional input window for feedback. Process is not done until user clicks Done button.
 
-Each stage loads and stores some data from the user and the intervention. For more information on what happens in the background, go to [How does a stress intervention get logged](https://github.com/PervasiveWellbeingTech/Home-Sweet-Office/wiki/Backend#how-does-a-stress-intervention-get-logged) in the Backend section of the Wiki
+Each stage loads and stores some data from the user and the intervention. For more information on what happens in the background, go to [How does a stress intervention get logged](https://github.com/PervasiveWellbeingTech/Home-Sweet-Office/wiki/Backend#stress-intervention-data) in the Backend section of the Wiki
 
 
 ## How to add more panels to the popup window
