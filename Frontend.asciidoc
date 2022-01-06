@@ -14,6 +14,7 @@ To add an onboarding screen, first create a new `<div>` object in onboarding-vie
 Then, in the properties section of onboarding-view.ls,  update the `output` variable of `slide_idx` to match the total number of slides. Next, also update the `output` variable under `last_slide_idx`. This will allow the screen buttons to work for the correct number of skips.
 
 Here is an example of an onboarding screen. `<onboarding-bandit-hso>` was created and imported as another file.
+
 ``` 
     <div id="screen6" slide-name="bandit_slide" class="slide" style="width: 100vw; height: 100vh; overflow: auto; background-color:rgb(81, 167,249)">
         <div style="margin-bottom: 200px">
@@ -21,6 +22,7 @@ Here is an example of an onboarding screen. `<onboarding-bandit-hso>` was create
             <onboarding-bandit-hso is_onboarding="true" id="onboarding-bandit" />
         </div>
     </div>
+
 ```
 
 ## How does the popup window work
@@ -39,7 +41,10 @@ The stress intervention process starts when the user clicks the "begin" button u
 
 Here are all the panels the user goes through when completing the stress intervention process. The user can exit at any stage of the process. If the user exits the popup window, their stage and process data will be saved until an internal timer reaches a threshold. See `# Reset stress intervention if timer reaches threshold` in background.ls:
 
-```home -> stress_before -> intervention_loading -> intervention_display -> ask_intervention_done (or intervention_end if skipped) -> stress_after -> intervention_end```
+```
+home -> stress_before -> intervention_loading -> intervention_display -> ask_intervention_done (or intervention_end if skipped) -> stress_after -> intervention_end
+
+```
 
 - home: Initial panel that shows once icon is clicked. Includes the Stress Management, Productivity, and Most visited sites cards. 
 - stress_before: 10-point scale that asks user "How stressed are you feeling right now?"
@@ -71,6 +76,7 @@ Here is an example of a panel in popup.html
             </div>
           </paper-card>
         </template>
+
 ```
 
 To make panel show up:
