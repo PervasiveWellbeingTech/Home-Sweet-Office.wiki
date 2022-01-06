@@ -10,12 +10,17 @@ HSO was further developed from Habitlab. You can find the [code for Habitlab her
 
 # Developer Information
 Below is the most relevant information for how to make changes to HSO.
+
 ## [Frontend](https://github.com/PervasiveWellbeingTech/Home-Sweet-Office/wiki/Frontend)
-* Typescript, Livescript, the Popup.html window, the onboarding window
 * How to add more onboarding screens
+* How does the popup window work
+* How does a stress intervention work
 * How to add more panels to the popup window
 * How does the nudge icon work
+* Nudge
+* Notif
 * How does the survey button work
+
 ## [Backend](https://github.com/PervasiveWellbeingTech/Home-Sweet-Office/wiki/Backend)
 * Popup backend, onboarding backend, background file
 * What happens in the background
