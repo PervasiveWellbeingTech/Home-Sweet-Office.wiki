@@ -22,11 +22,12 @@ Below is the most relevant information for how to make changes to HSO.
 * How does the survey button work
 
 ## [Backend](https://github.com/PervasiveWellbeingTech/Home-Sweet-Office/wiki/Backend)
-* Popup backend, onboarding backend, background file
 * What happens in the background
 * How does HSO log data
-* How does getting a stress intervention work
-* How does a stress intervention get logged
+* Onboarding data
+* Click data
+* Scroll data
+* Stress intervention data / Contextual data
 * How does the survey button work in the backend
 
 ## [Testing](https://github.com/PervasiveWellbeingTech/Home-Sweet-Office/wiki/Testing)
