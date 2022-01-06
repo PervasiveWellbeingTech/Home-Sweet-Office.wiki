@@ -40,9 +40,14 @@ Below is the most relevant information for how to make changes to HSO.
 
 ## [External](https://github.com/PervasiveWellbeingTech/Home-Sweet-Office/wiki/External)
 ### ML
-A ML server is deployed and managed in Google Cloud.
+A multiarmed bandit ML server is deployed and managed in Google Cloud. See someone from lab for access.
+
 ### Google Cloud
-The backend of HSO is managed in Google Cloud. The saved [code for the servers is here](https://github.com/PervasiveWellbeingTech/HSO-Server). The repository is not linked to the actual deployed server code.
+The backend of HSO is managed in Google Cloud. The saved [code for the servers is here](https://github.com/PervasiveWellbeingTech/HSO-Server). The repository is not linked to the actual deployed server code. See someone from lab for access.
+
 ### MongoDB
-HSO data (not habitlab) is logged into a MongoDB database. 
+HSO data (not habitlab) is logged into a MongoDB database. See someone from lab for access.
+
+### Qualtrics Surveys
+The surveys sent to users are managed through the MongoDB database. The actual lab surveys are made in Qualtrics. See someone from lab for access.
 
