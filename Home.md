@@ -34,7 +34,7 @@ Below is the most relevant information for how to make changes to HSO.
 ## [Publishing](https://github.com/PervasiveWellbeingTech/Home-Sweet-Office/wiki/Publishing)
 * How to publish extension in Google Chrome Store
 
-## [External](https://github.com/PervasiveWellbeingTech/Home-Sweet-Office/wiki/External)
+## External
 ### ML
 A multiarmed bandit ML server is deployed and managed in Google Cloud. See someone from lab for access.
 
