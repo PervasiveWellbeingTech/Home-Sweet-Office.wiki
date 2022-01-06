@@ -1,6 +1,30 @@
+## How does the onboarding process work
+Files: onboarding-view.html, onboarding-view.ls, background.ls
+
+When HSO is installed, the code under `## Open the options page on first run` in background.ls executes and a new tab is opened on the onboarding process: `chrome.tabs.create {url: 'options.html#onboarding'}`
+
+Once the user completes the questions, which are being stored and updated in localstorage, the information is sent to the HSO server in MongoDB to be stored as a user profile. See `onboarding-view.ls` for more details.
+
+
 ## How to add more onboarding screens
+Files: onboarding-view.html, onboarding-view.ls
+
+To add an onboarding screen, first create a new `<div>` object in onboarding-view.html and name it. Inside this div you can customize your new page or import an object from another file. 
+
+Then, in the properties section of onboarding-view.ls,  update the `output` variable of `slide_idx` to match the total number of slides. Next, also update the `output` variable under `last_slide_idx`. This will allow the screen buttons to work for the correct number of skips.
+
+Here is an example of an onboarding screen. `<onboarding-bandit-hso>` was created and imported as another file.
+``` 
+    <div id="screen6" slide-name="bandit_slide" class="slide" style="width: 100vw; height: 100vh; overflow: auto; background-color:rgb(81, 167,249)">
+        <div style="margin-bottom: 200px">
+            <div class="slide_num"> 4/14 </div>
+            <onboarding-bandit-hso is_onboarding="true" id="onboarding-bandit" />
+        </div>
+    </div>
+```
 
 ## How does the popup window work
+Files: popup.html, popup.ls
 
 The popup window opens and the code in popup.ls runs whenever the user clicks on the extension icon.
 
