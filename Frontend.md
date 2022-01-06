@@ -9,12 +9,23 @@ Popup.ls checks the localstorage browser variables to see which panel to display
 The popup window opens on the "home" panel. This includes the Stress Management, Productivity, and Most visited sites cards. 
 
 ## How does a stress intervention work
-Files: popup.html, popup.ls
+Files: popup.html, popup.ls, background.ls
 
+The stress intervention process starts when the user clicks the "begin" button under the Stress Management section in the home panel.
 
-Panels:
+Here are all the panels the user goes through when completing the stress intervention process. The user can exit at any stage of the process. If the user exits the popup window, their stage and process data will be saved until an internal timer reaches a threshold. See `# Reset stress intervention if timer reaches threshold` in background.ls:
 
-```home -> stress_before -> intervention_loading -> intervention_display -> ask_intervention_done -> (intervention_end or stress_after) -> intervention_end```
+```home -> stress_before -> intervention_loading -> intervention_display -> ask_intervention_done (or intervention_end if skipped) -> stress_after -> intervention_end```
+
+- home: Initial panel that shows once icon is clicked. Includes the Stress Management, Productivity, and Most visited sites cards. 
+- stress_before: 10-point scale that asks user "How stressed are you feeling right now?"
+- intervention_loading: Loading screen that appears while extension requests intervention and is waiting for server to respond
+- intervention_display: Details of stress intervention. Includes name, type, icon and two buttons to either Do or Skip intervention. 
+- ask_intervention_done: Panel with 2 buttons to log whether intervention was completed or not.
+- stress_after: 5-point scale that asks user "How did you feel after completing intervention?" from Much Better to Much Worse
+- intervention_end: Last panel with optional input window for feedback. Process is not done until user clicks Done button.
+
+Each stage loads and stores some data from the user and the intervention. For more information on what happens in the background, go to [How does a stress intervention get logged](https://github.com/PervasiveWellbeingTech/Home-Sweet-Office/wiki/Backend#how-does-a-stress-intervention-get-logged) in the Backend section of the Wiki
 
 
 ## How to add more panels to the popup window
